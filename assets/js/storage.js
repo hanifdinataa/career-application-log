@@ -4,7 +4,7 @@
  */
 
 const STORAGE_KEY = 'jobTrackerDB';
-const SEED_VERSION = 'v11_seed_27_asiantech';
+const SEED_VERSION = 'v12_seed_29_balaibahasa';
 
 const DEFAULT_INITIAL_APPLICATIONS = [
   {
@@ -357,6 +357,32 @@ const DEFAULT_INITIAL_APPLICATIONS = [
     notes: 'Email fika@asian-technology.com & WA Fika 0822-6506-6398. Pengalaman QA Tester di Neuronworks.',
     createdAt: '2026-11-24T08:00:00.000Z',
     updatedAt: '2026-11-24T08:00:00.000Z'
+  },
+  {
+    id: 'app_28',
+    companyName: 'Balai Bahasa Provinsi Sumbar',
+    position: 'Pranata Komputer/IT',
+    location: 'Padang',
+    workMode: 'WFO',
+    applicationDate: '2026-11-30',
+    jobSource: 'MAGANGHUB',
+    status: 'Ditolak',
+    notes: '',
+    createdAt: '2026-11-30T09:00:00.000Z',
+    updatedAt: '2026-11-30T09:00:00.000Z'
+  },
+  {
+    id: 'app_29',
+    companyName: 'Balai Bahasa Provinsi Sumbar',
+    position: 'Data Analis',
+    location: 'Padang',
+    workMode: 'WFO',
+    applicationDate: '2026-11-30',
+    jobSource: 'MAGANGHUB',
+    status: 'Ditolak',
+    notes: '',
+    createdAt: '2026-11-30T09:00:00.000Z',
+    updatedAt: '2026-11-30T09:00:00.000Z'
   }
 ];
 
