@@ -4,7 +4,7 @@
  */
 
 const STORAGE_KEY = 'jobTrackerDB';
-const SEED_VERSION = 'v14_seed_33_nonamanis';
+const SEED_VERSION = 'v15_seed_34_akhki';
 
 const DEFAULT_INITIAL_APPLICATIONS = [
   {
@@ -435,6 +435,19 @@ const DEFAULT_INITIAL_APPLICATIONS = [
     notes: 'Menunggu HRD',
     createdAt: '2026-12-15T09:28:00.000Z',
     updatedAt: '2026-12-15T09:28:00.000Z'
+  },
+  {
+    id: 'app_34',
+    companyName: 'AKHKI',
+    position: 'Diklat Langsung Kerja',
+    location: 'Padang',
+    workMode: 'WFO',
+    applicationDate: '2026-12-15',
+    jobSource: '-',
+    status: 'Sudah Melamar',
+    notes: '',
+    createdAt: '2026-12-15T19:14:00.000Z',
+    updatedAt: '2026-12-15T19:14:00.000Z'
   }
 ];
 
