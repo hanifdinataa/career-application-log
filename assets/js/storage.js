@@ -4,7 +4,7 @@
  */
 
 const STORAGE_KEY = 'jobTrackerDB';
-const SEED_VERSION = 'v17_seed_36_cititex';
+const SEED_VERSION = 'v18_seed_37_eliaschool';
 
 const DEFAULT_INITIAL_APPLICATIONS = [
   {
@@ -474,6 +474,19 @@ const DEFAULT_INITIAL_APPLICATIONS = [
     notes: 'https://bit.ly/4e0g6Ge | Jl. Pemuda No. 24, Olo, Padang Barat',
     createdAt: '2026-12-15T19:59:00.000Z',
     updatedAt: '2026-12-15T19:59:00.000Z'
+  },
+  {
+    id: 'app_37',
+    companyName: 'Elia School',
+    position: 'Staff Administrasi',
+    location: 'Padang',
+    workMode: 'WFO',
+    applicationDate: '2026-12-15',
+    jobSource: 'Instagram',
+    status: 'Sudah Melamar',
+    notes: 'Email: eliaschool.pdg@gmail.com | Jl. Hang Tuah No. 227 Belakang Tangsi',
+    createdAt: '2026-12-15T20:10:00.000Z',
+    updatedAt: '2026-12-15T20:10:00.000Z'
   }
 ];
 
