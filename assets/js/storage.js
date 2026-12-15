@@ -4,7 +4,7 @@
  */
 
 const STORAGE_KEY = 'jobTrackerDB';
-const SEED_VERSION = 'v15_seed_34_akhki';
+const SEED_VERSION = 'v16_seed_35_giantsyariah';
 
 const DEFAULT_INITIAL_APPLICATIONS = [
   {
@@ -448,6 +448,19 @@ const DEFAULT_INITIAL_APPLICATIONS = [
     notes: '',
     createdAt: '2026-12-15T19:14:00.000Z',
     updatedAt: '2026-12-15T19:14:00.000Z'
+  },
+  {
+    id: 'app_35',
+    companyName: 'Giant Syariah',
+    position: 'Staf Pagi / Staf Sore',
+    location: 'Bukittinggi',
+    workMode: 'WFO',
+    applicationDate: '2026-12-15',
+    jobSource: 'Instagram',
+    status: 'Sudah Melamar',
+    notes: 'Email: giantsyariahhtl@gmail.com | IG: @giantsyariahhotel',
+    createdAt: '2026-12-15T19:25:00.000Z',
+    updatedAt: '2026-12-15T19:25:00.000Z'
   }
 ];
 
