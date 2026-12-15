@@ -4,7 +4,7 @@
  */
 
 const STORAGE_KEY = 'jobTrackerDB';
-const SEED_VERSION = 'v13_seed_32_dec15';
+const SEED_VERSION = 'v14_seed_33_nonamanis';
 
 const DEFAULT_INITIAL_APPLICATIONS = [
   {
@@ -422,6 +422,19 @@ const DEFAULT_INITIAL_APPLICATIONS = [
     notes: 'Menunggu HRD',
     createdAt: '2026-12-15T09:10:00.000Z',
     updatedAt: '2026-12-15T09:10:00.000Z'
+  },
+  {
+    id: 'app_33',
+    companyName: 'Nona Manis Kopitiam',
+    position: 'Cook Helper',
+    location: 'Padang',
+    workMode: 'WFO',
+    applicationDate: '2026-12-15',
+    jobSource: 'Email',
+    status: 'Sudah Melamar',
+    notes: 'Menunggu HRD',
+    createdAt: '2026-12-15T09:28:00.000Z',
+    updatedAt: '2026-12-15T09:28:00.000Z'
   }
 ];
 
