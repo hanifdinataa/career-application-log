@@ -4,7 +4,7 @@
  */
 
 const STORAGE_KEY = 'jobTrackerDB';
-const SEED_VERSION = 'v16_seed_35_giantsyariah';
+const SEED_VERSION = 'v17_seed_36_cititex';
 
 const DEFAULT_INITIAL_APPLICATIONS = [
   {
@@ -461,6 +461,19 @@ const DEFAULT_INITIAL_APPLICATIONS = [
     notes: 'Email: giantsyariahhtl@gmail.com | IG: @giantsyariahhotel',
     createdAt: '2026-12-15T19:25:00.000Z',
     updatedAt: '2026-12-15T19:25:00.000Z'
+  },
+  {
+    id: 'app_36',
+    companyName: 'Cititex Padang',
+    position: 'Staff Warehouse/Gudang',
+    location: 'Padang',
+    workMode: 'WFO',
+    applicationDate: '2026-12-15',
+    jobSource: 'Instagram',
+    status: 'Sudah Melamar',
+    notes: 'https://bit.ly/4e0g6Ge | Jl. Pemuda No. 24, Olo, Padang Barat',
+    createdAt: '2026-12-15T19:59:00.000Z',
+    updatedAt: '2026-12-15T19:59:00.000Z'
   }
 ];
 
