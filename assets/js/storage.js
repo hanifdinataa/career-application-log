@@ -4,7 +4,7 @@
  */
 
 const STORAGE_KEY = 'jobTrackerDB';
-const SEED_VERSION = 'v12_seed_29_balaibahasa';
+const SEED_VERSION = 'v13_seed_32_dec15';
 
 const DEFAULT_INITIAL_APPLICATIONS = [
   {
@@ -383,6 +383,45 @@ const DEFAULT_INITIAL_APPLICATIONS = [
     notes: '',
     createdAt: '2026-11-30T09:00:00.000Z',
     updatedAt: '2026-11-30T09:00:00.000Z'
+  },
+  {
+    id: 'app_30',
+    companyName: 'PT. Permata Indonesia',
+    position: 'Marketing WiFi',
+    location: 'Padang',
+    workMode: 'WFO',
+    applicationDate: '2026-12-15',
+    jobSource: 'Instagram',
+    status: 'Sudah Melamar',
+    notes: 'Menunggu HRD',
+    createdAt: '2026-12-15T09:00:00.000Z',
+    updatedAt: '2026-12-15T09:00:00.000Z'
+  },
+  {
+    id: 'app_31',
+    companyName: 'Kiosk Restaurant',
+    position: 'Kitchen Crew',
+    location: 'Padang',
+    workMode: 'WFO',
+    applicationDate: '2026-12-15',
+    jobSource: 'Instagram',
+    status: 'Sudah Melamar',
+    notes: 'Menunggu HRD',
+    createdAt: '2026-12-15T09:05:00.000Z',
+    updatedAt: '2026-12-15T09:05:00.000Z'
+  },
+  {
+    id: 'app_32',
+    companyName: 'Paranona',
+    position: 'Waiters / Waitress',
+    location: 'Padang',
+    workMode: 'WFO',
+    applicationDate: '2026-12-15',
+    jobSource: 'IG',
+    status: 'Sudah Melamar',
+    notes: 'Menunggu HRD',
+    createdAt: '2026-12-15T09:10:00.000Z',
+    updatedAt: '2026-12-15T09:10:00.000Z'
   }
 ];
 
